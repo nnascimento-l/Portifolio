@@ -1,0 +1,53 @@
+[
+  {
+    "categoria": "Front-end",
+    "cor": "#38bdf8",
+    "itens": [
+      { "nome": "HTML5", "icone": "assets/icons/html5.svg" },
+      { "nome": "CSS3", "icone": "assets/icons/css3.svg" },
+      { "nome": "JavaScript", "icone": "assets/icons/javascript.svg" }
+    ]
+  },
+  {
+    "categoria": "Back-end",
+    "cor": "#f472b6",
+    "itens": [
+      { "nome": "Python", "icone": "assets/icons/python.svg" },
+      { "nome": "PHP", "icone": "assets/icons/php.svg" },
+      { "nome": "Java", "icone": "assets/icons/java.svg" }
+    ]
+  },
+  {
+    "categoria": "Banco de Dados",
+    "cor": "#34d399",
+    "itens": [
+      { "nome": "SQL", "icone": "assets/icons/sql.svg" },
+      { "nome": "LocalStorage", "icone": "assets/icons/localstorage.svg" }
+    ]
+  },
+  {
+    "categoria": "Dados & Negócios",
+    "cor": "#fbbf24",
+    "itens": [
+      { "nome": "Power BI", "icone": "assets/icons/powerbi.svg" },
+      { "nome": "SAP", "icone": "assets/icons/sap.svg" }
+    ]
+  },
+  {
+    "categoria": "Ferramentas",
+    "cor": "#a78bfa",
+    "itens": [
+      { "nome": "Git", "icone": "assets/icons/git.svg" },
+      { "nome": "GitHub", "icone": "assets/icons/github.svg", "claro": true },
+      { "nome": "VS Code", "icone": "assets/icons/vscode.svg" }
+    ]
+  },
+  {
+    "categoria": "Inteligência Artificial",
+    "cor": "#818cf8",
+    "itens": [
+      { "nome": "Google Antigravity IDE", "icone": "assets/icons/antigravity.svg" },
+      { "nome": "Google AI Studio", "icone": "assets/icons/ai-studio.svg" }
+    ]
+  }
+]

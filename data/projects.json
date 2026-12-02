@@ -1,0 +1,108 @@
+[
+  {
+    "id": "imperio-russo",
+    "titulo": "Império Russo (WordPress)",
+    "tipo": "Site WordPress",
+    "resumo": "Migração de site estático para WordPress, editável pelo painel.",
+    "miniatura": "assets/projetos/thumbs/ImperioRusso.jpg",
+    "imagem": "assets/projetos/ImperioRusso.jpg",
+    "galeria": [],
+    "descricao": "Migração do site estático do Império Russo para WordPress, com tema próprio, menu em vários níveis, carrossel de publicações e formulário de passaporte. Feito para que o dono atualize textos, fotos e decretos pelo painel, sem mexer em código.",
+    "tags": [
+      "WordPress",
+      "Astra",
+      "PHP",
+      "CSS3"
+    ],
+    "github": "https://github.com/nnascimento-l/Imperio-WP-Theme",
+    "deploy": "https://imperiorusso.org"
+  },
+  {
+    "id": "economarket",
+    "titulo": "Economarket",
+    "tipo": "Aplicativo web (PWA)",
+    "resumo": "Comparador de preços de supermercado para montar a lista de compras.",
+    "miniatura": "assets/projetos/thumbs/economarket.jpg",
+    "imagem": "assets/projetos/economarket.jpg",
+    "galeria": [],
+    "descricao": "Comparador de preços de supermercado feito com HTML, CSS e JavaScript puro. O usuário monta a lista de compras e vê onde cada item sai mais barato antes de sair de casa. Pode ser instalado no celular como aplicativo (PWA).",
+    "tags": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "PWA"
+    ],
+    "github": "https://github.com/nnascimento-l/economarket",
+    "deploy": "https://economarket.vercel.app"
+  },
+  {
+    "id": "diagnostico-maslow",
+    "titulo": "Diagnóstico de Motivação (Maslow)",
+    "tipo": "Aplicação web",
+    "resumo": "Autodiagnóstico com 30 perguntas, gráfico de resultado e relatório em PDF.",
+    "miniatura": "assets/projetos/thumbs/diagnostico-maslow.jpg",
+    "imagem": "assets/projetos/diagnostico-maslow.jpg",
+    "galeria": [],
+    "descricao": "Aplicação web de autodiagnóstico com 30 perguntas de escolha A/B. Ela soma a pontuação de cada elemento, apresenta o resultado em um gráfico e permite baixar o relatório em PDF. Projeto de curricularização.",
+    "tags": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "PDF"
+    ],
+    "github": "https://github.com/nnascimento-l/diagnostico-motivacao-maslow",
+    "deploy": "https://diagnostico-motivacao-maslow.vercel.app"
+  },
+  {
+    "id": "fruttino-andino",
+    "titulo": "Fruttino Andino",
+    "tipo": "Identidade visual e site",
+    "resumo": "Marca de bebidas do Chile com protótipo interativo de site.",
+    "miniatura": "assets/projetos/thumbs/fruttino-andino.jpg",
+    "imagem": "assets/projetos/fruttino-andino.jpg",
+    "galeria": [],
+    "descricao": "Projeto de marca de bebidas do Chile com quatro sabores: Chirimoya, Morango, Maqui e Manzana. Inclui identidade visual e protótipo interativo de site, desenhado no Figma e levado para o código.",
+    "tags": [
+      "HTML5",
+      "CSS3",
+      "Figma"
+    ],
+    "github": "https://github.com/nnascimento-l/fruttino-andino",
+    "deploy": "https://fruttino-andino-rho.vercel.app"
+  },
+  {
+    "id": "analise-cursos-senai",
+    "titulo": "Análise de Interesse em Cursos - SENAI",
+    "tipo": "Dashboard Power BI",
+    "resumo": "Dashboard sobre o interesse em cursos de um Centro de Formação do SENAI.",
+    "miniatura": "assets/projetos/thumbs/dashboard-senai.jpg",
+    "imagem": "assets/projetos/dashboard-senai.jpg",
+    "galeria": [],
+    "descricao": "Dashboard interativo em Power BI que analisa o interesse de pessoas em cursos de um Centro de Formação Profissional do SENAI, cruzando informações de cursos, unidades, patrimônio e alunos em um só relatório.",
+    "tags": [
+      "Power BI",
+      "DAX",
+      "Análise de Dados"
+    ],
+    "github": "https://github.com/nnascimento-l/Analise-Interesse-Cursos-SENAI",
+    "deploy": ""
+  },
+  {
+    "id": "f1-album",
+    "titulo": "F1-Digital-Sticker-Album",
+    "tipo": "Aplicação web",
+    "resumo": "Álbum digital de figurinhas da Fórmula 1 com livro folheável em 3D.",
+    "miniatura": "assets/projetos/thumbs/f1-album.jpg",
+    "imagem": "assets/projetos/f1-album.jpg",
+    "galeria": [],
+    "descricao": "Álbum digital interativo de figurinhas da Fórmula 1, com livro folheável em 3D e tema claro/escuro. Feito na Imersão Alura.",
+    "tags": [
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "Web Design"
+    ],
+    "github": "https://github.com/nnascimento-l/F1-Digital-Sticker-Album",
+    "deploy": "https://f1-digital-sticker-album.vercel.app"
+  }
+]
