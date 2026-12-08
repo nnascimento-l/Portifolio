@@ -1,0 +1,121 @@
+{
+  "nome": "Lucas Nascimento",
+  "ano": "2026",
+  "funcoes": [
+    "Desenvolvedor",
+    "Analista de Dados"
+  ],
+  "formacao": "Tecnólogo em Informática para Negócios, FATEC São Bernardo do Campo",
+  "foto": "assets/img/avatar.webp",
+  "logo": "assets/img/logo-ln.png",
+  "menu": [
+    {
+      "rotulo": "Início",
+      "ancora": "#inicio"
+    },
+    {
+      "rotulo": "Sobre mim",
+      "ancora": "#sobre"
+    },
+    {
+      "rotulo": "Habilidades",
+      "ancora": "#habilidades"
+    },
+    {
+      "rotulo": "Projetos",
+      "ancora": "#projetos"
+    },
+    {
+      "rotulo": "Certificados",
+      "ancora": "#certificados"
+    },
+    {
+      "rotulo": "Contato",
+      "ancora": "#contato"
+    }
+  ],
+  "intro": {
+    "titulo": [
+      "Bem-vindo ao meu",
+      "portfólio digital"
+    ],
+    "botao": "Start",
+    "atalhos": [
+      {
+        "icone": "codigo",
+        "rotulo": "Projetos",
+        "url": "#projetos"
+      },
+      {
+        "icone": "usuario",
+        "rotulo": "Sobre mim",
+        "url": "#sobre"
+      },
+      {
+        "icone": "github",
+        "rotulo": "GitHub",
+        "url": "https://github.com/nnascimento-l"
+      }
+    ]
+  },
+  "inicio": {
+    "titulo": "Portfólio",
+    "indice": "índice"
+  },
+  "sobre": {
+    "titulo": "Sobre mim",
+    "paragrafos": [
+      "Sou estudante de Informática para Negócios na FATEC São Bernardo do Campo e construo minha carreira entre o desenvolvimento web e a análise de dados. No front-end trabalho com HTML, CSS e JavaScript, e no back-end com PHP e Java. Em dados, uso SQL e Python para organizar informações e Power BI para transformá-las em dashboards que ajudam a decidir.",
+      "Também levo para os projetos a vivência com processos de Supply Chain e com o SAP na Nestlé, o que me ajuda a entender o problema do negócio antes de escrever a primeira linha de código."
+    ],
+    "curriculo": {
+      "rotulo": "Visualizar Currículo",
+      "arquivo": "assets/docs/Curriculo_Lucas_Nascimento.pdf"
+    }
+  },
+  "habilidades": {
+    "titulo": "Habilidades",
+    "texto": "As tecnologias que uso nos meus projetos, separadas por área."
+  },
+  "projetos": {
+    "titulo": "Projetos",
+    "texto": "Escolha um projeto na prateleira ou pesquise por nome ou tecnologia.",
+    "busca": {
+      "placeholder": "Pesquisar nome ou tecnologia",
+      "vazio": "Nenhum projeto encontrado. Tente outra palavra."
+    }
+  },
+  "certificados": {
+    "titulo": "Certificados",
+    "texto": "Cursos concluídos, agrupados por instituição."
+  },
+  "contato": {
+    "titulo": "Vamos construir algo.",
+    "paragrafos": [
+      "Tem uma vaga, um projeto ou só quer trocar uma ideia?",
+      "Pode me chamar por qualquer um destes."
+    ],
+    "links": [
+      {
+        "tipo": "email",
+        "valor": "lunasc.dev@gmail.com",
+        "url": "mailto:lunasc.dev@gmail.com"
+      },
+      {
+        "tipo": "whatsapp",
+        "valor": "(11) 95364-8456",
+        "url": "https://wa.me/5511953648456"
+      },
+      {
+        "tipo": "linkedin",
+        "valor": "Lucas Nascimento",
+        "url": "https://www.linkedin.com/in/lucasnascimentoosilva/"
+      },
+      {
+        "tipo": "github",
+        "valor": "nnascimento-l",
+        "url": "https://github.com/nnascimento-l"
+      }
+    ]
+  }
+}

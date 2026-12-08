@@ -1,0 +1,19 @@
+[
+  {
+    "instituicao": "SENAI",
+    "itens": [
+      { "titulo": "Banco de Dados para Data Sciense" },
+      { "titulo": "Microsoft AI-900 - Fundamentos de Inteligencia Artificial" },
+      { "titulo": "Lógica de Programação" },
+      { "titulo": "Excel Basico" },
+      { "titulo": "Power BI" }
+    ]
+  },
+  {
+    "instituicao": "Alura",
+    "itens": [
+      { "titulo": "Imersão Engenharia de Software: Dev na Era da IA" },
+      { "titulo": "Imersão Arquitetura de Programação Web com IA" }
+    ]
+  }
+]

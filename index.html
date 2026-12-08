@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lucas Nascimento | Desenvolvedor &amp; Analista de Dados</title>
+  <meta name="description" content="Portfólio de Lucas Nascimento, desenvolvedor e analista de dados, tecnólogo em Informática para Negócios na FATEC São Bernardo do Campo.">
+  <meta name="theme-color" content="#0b0b0b">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=20">
+  <script src="js/script.js?v=20" defer></script>
+</head>
+<body class="is-intro">
+  <div class="intro" id="intro">
+    <div class="intro__inner">
+      <nav class="intro__icons" id="introIcons" aria-label="Atalhos rápidos"></nav>
+      <h1 class="intro__title" id="introTitle">
+        <span class="intro__line">Bem-vindo ao meu</span>
+        <span class="intro__line">portfólio digital</span>
+      </h1>
+      <button class="pill" id="startBtn" type="button">
+        <span id="startLabel">Start</span>
+        <i data-icon="arrow"></i>
+      </button>
+    </div>
+  </div>
+
+  <div id="site">
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="nav" id="nav">
+      <a class="nav__brand" href="#inicio" aria-label="Ir para o início">
+        <img src="assets/img/logo-ln.png" alt="" width="34" height="19">
+      </a>
+      <button class="nav__toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navList">
+        <span>Menu</span><i aria-hidden="true"></i>
+      </button>
+      <nav aria-label="Navegação principal">
+        <ul class="nav__list" id="navList"></ul>
+      </nav>
+    </header>
+
+    <main id="conteudo">
+      <section class="section home" id="inicio" aria-label="Início">
+        <div class="folder">
+          <div class="folder__back">
+            <i class="folder__arrow" data-icon="arrow"></i>
+            <img class="folder__logo" id="homeLogo" src="assets/img/logo-ln.png" alt="" width="34" height="19">
+          </div>
+          <div class="folder__front">
+            <div class="folder__top">
+              <p class="folder__roles"><span class="typed" id="homeRoles"></span></p>
+              <span class="folder__year" id="homeYear"></span>
+            </div>
+            <h1 class="folder__title" id="homeTitle">Portfólio</h1>
+            <nav class="folder__index" aria-label="Índice do portfólio">
+              <ol id="homeIndex"></ol>
+            </nav>
+          </div>
+        </div>
+        <p class="home__sign" id="homeSign"></p>
+      </section>
+
+      <section class="section" id="sobre">
+        <div class="wrap reveal">
+          <p class="eyebrow"></p>
+          <h2 class="title"></h2>
+          <div class="about">
+            <div class="about__top">
+              <div class="prose" id="aboutText"></div>
+              <div class="about__side">
+                <ul class="stats" id="stats" aria-label="Resumo em números"></ul>
+              </div>
+            </div>
+            <div class="about__footer">
+              <a class="pill" id="cvBtn" href="assets/docs/Curriculo_Lucas_Nascimento.pdf" target="_blank" rel="noopener noreferrer">
+                <span>Visualizar Currículo</span>
+                <i data-icon="arrow"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="habilidades">
+        <div class="wrap reveal">
+          <p class="eyebrow"></p>
+          <h2 class="title"></h2>
+          <p class="lead" id="skillsLead"></p>
+          <div class="skills" id="skillsBox"></div>
+        </div>
+      </section>
+
+      <section class="section" id="projetos">
+        <div class="wrap reveal">
+          <div class="page-head">
+            <div>
+              <p class="eyebrow"></p>
+              <h2 class="title"></h2>
+            </div>
+            <div class="page-head__side">
+              <div class="search">
+                <i class="search__ico" data-icon="busca"></i>
+                <input id="projectSearch" type="search" placeholder="Pesquisar nome ou tecnologia" aria-label="Pesquisar projetos" autocomplete="off">
+                <kbd class="search__key">/</kbd>
+              </div>
+              <p class="lead" id="projectsLead"></p>
+            </div>
+          </div>
+          <div id="projectsBox"></div>
+        </div>
+      </section>
+
+      <section class="section" id="certificados">
+        <div class="wrap reveal">
+          <p class="eyebrow"></p>
+          <h2 class="title"></h2>
+          <p class="lead" id="certsLead"></p>
+          <div class="certs" id="certsBox"></div>
+        </div>
+      </section>
+
+      <section class="section contact" id="contato">
+        <div class="wrap reveal">
+          <svg class="contact__lines" viewBox="0 0 1200 260" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0 230 C 120 250, 190 120, 130 80 C 80 50, 40 110, 120 170 C 260 270, 520 220, 700 190 C 880 160, 1010 60, 1200 20"/>
+          </svg>
+          <p class="eyebrow"></p>
+          <h2 class="title title--bold"></h2>
+          <div class="prose" id="contactText"></div>
+          <ul class="contact__list" id="contactList"></ul>
+          <div class="contact__photo">
+            <img id="contactPhoto" src="assets/img/avatar.webp" alt="Lucas Nascimento" loading="lazy" decoding="async">
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap">
+        <span id="footerText"></span>
+        <a class="footer__top" href="#inicio">voltar ao topo <i data-icon="arrow"></i></a>
+      </div>
+    </footer>
+  </div>
+
+  <dialog class="modal" id="projectModal" aria-labelledby="modalTitle">
+    <button class="modal__close" id="modalClose" type="button" aria-label="Fechar projeto">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="modal__box" id="modalBody"></div>
+  </dialog>
+</body>
+</html>
