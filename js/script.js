@@ -14,7 +14,7 @@
   const pid = (p) => p.id || norm(p.titulo).replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 
   const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const fx = !reduceMotion && matchMedia("(hover: hover) and (pointer: fine) and (min-width: 769px)").matches;
+  const fx = !reduceMotion;
 
   const line = (body) =>
     `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${body}</svg>`;
