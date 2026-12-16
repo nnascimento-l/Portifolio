@@ -4,8 +4,8 @@
     "titulo": "Fruttino Andino (Full-Stack)",
     "tipo": "E-commerce full-stack",
     "resumo": "E-commerce de vinho chileno com fruta, API Node.js/Express e banco PostgreSQL na nuvem.",
-    "miniatura": "assets/projetos/thumbs/fruttino-andino-ecommerce.jpg",
-    "imagem": "assets/projetos/fruttino-andino-ecommerce.jpg",
+    "miniatura": "assets/projetos/thumbs/fruttino-andino-ecommerce.png",
+    "imagem": "assets/projetos/fruttino-andino-ecommerce.png",
     "galeria": [],
     "descricao": "Aplicação web full-stack de e-commerce para uma marca de vinhos chilenos com fruta, evoluída de um projeto colaborativo (Fatec SBC e Duoc UC) para um sistema em produção. Conta com verificação de maioridade (18+), termos LGPD, consulta de CEP e seleção da unidade de distribuição mais próxima. No back-end, possui API em Node.js/Express na Vercel conectada a um banco PostgreSQL (Neon) com 7 tabelas, transações ACID, hash de senhas e fluxo completo de pedidos simulados.",
     "tags": [
