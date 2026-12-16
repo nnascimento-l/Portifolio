@@ -7,7 +7,7 @@
     "miniatura": "assets/projetos/thumbs/fruttino-andino-ecommerce.png",
     "imagem": "assets/projetos/fruttino-andino-ecommerce.png",
     "galeria": [],
-    "descricao": "Aplicação web full-stack de e-commerce para uma marca de vinhos chilenos com fruta, evoluída de um projeto colaborativo (Fatec SBC e Duoc UC) para um sistema em produção. Conta com verificação de maioridade (18+), termos LGPD, consulta de CEP e seleção da unidade de distribuição mais próxima. No back-end, possui API em Node.js/Express na Vercel conectada a um banco PostgreSQL (Neon) com 7 tabelas, transações ACID, hash de senhas e fluxo completo de pedidos simulados.",
+    "descricao": "desenvolvido a partir de uma ideia minha para evoluir o protótipo colaborativo da faculdade (FATEC SBC e Duoc UC) em um e-commerce full-stack completo. Além da vitrine da marca chilena de vinhos com fruta, criei por conta própria toda a arquitetura de back-end e regras de negócio: verificação de maioridade (18+), termos LGPD, consulta de CEP e seleção da unidade de distribuição mais próxima. A API em Node.js/Express (Vercel) integra um banco PostgreSQL (Neon) com 7 tabelas, transações ACID, hash de senhas e fluxo completo de pedidos simulados.",
     "tags": [
       "Node.js",
       "Express",
