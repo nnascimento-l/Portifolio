@@ -1,4 +1,26 @@
 [
+{
+    "id": "fruttino-andino-ecommerce",
+    "titulo": "Fruttino Andino (Full-Stack)",
+    "tipo": "E-commerce full-stack",
+    "resumo": "E-commerce de vinho chileno com fruta, API Node.js/Express e banco PostgreSQL na nuvem.",
+    "miniatura": "assets/projetos/thumbs/fruttino-andino-ecommerce.jpg",
+    "imagem": "assets/projetos/fruttino-andino-ecommerce.jpg",
+    "galeria": [],
+    "descricao": "Aplicação web full-stack de e-commerce para uma marca de vinhos chilenos com fruta, evoluída de um projeto colaborativo (Fatec SBC e Duoc UC) para um sistema em produção. Conta com verificação de maioridade (18+), termos LGPD, consulta de CEP e seleção da unidade de distribuição mais próxima. No back-end, possui API em Node.js/Express na Vercel conectada a um banco PostgreSQL (Neon) com 7 tabelas, transações ACID, hash de senhas e fluxo completo de pedidos simulados.",
+    "tags": [
+      "Node.js",
+      "Express",
+      "PostgreSQL",
+      "Neon",
+      "HTML5",
+      "CSS3",
+      "JavaScript"
+    ],
+    "github": "https://github.com/nnascimento-l/fruttino-andino-ecommerce",
+    "deploy": "https://fruttino-andino-ecommerce.vercel.app"
+  },
+
   {
     "id": "imperio-russo",
     "titulo": "Império Russo (WordPress)",
