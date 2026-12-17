@@ -1,7 +1,7 @@
 [
-{
+  {
     "id": "fruttino-andino-ecommerce",
-    "titulo": "Fruttino Andino (Full-Stack)",
+    "titulo": "Fruttino Andino (E-commerce)",
     "tipo": "E-commerce full-stack",
     "resumo": "E-commerce de vinho chileno com fruta, API Node.js/Express e banco PostgreSQL na nuvem.",
     "miniatura": "assets/projetos/thumbs/fruttino-andino-ecommerce.png",
@@ -20,7 +20,6 @@
     "github": "https://github.com/nnascimento-l/fruttino-andino-ecommerce",
     "deploy": "https://fruttino-andino-ecommerce.vercel.app"
   },
-
   {
     "id": "imperio-russo",
     "titulo": "Império Russo (WordPress)",
@@ -40,24 +39,6 @@
     "deploy": "https://imperiorusso.org"
   },
   {
-    "id": "economarket",
-    "titulo": "Economarket",
-    "tipo": "Aplicativo web (PWA)",
-    "resumo": "Comparador de preços de supermercado para montar a lista de compras.",
-    "miniatura": "assets/projetos/thumbs/economarket.jpg",
-    "imagem": "assets/projetos/economarket.jpg",
-    "galeria": [],
-    "descricao": "Comparador de preços de supermercado feito com HTML, CSS e JavaScript puro. O usuário monta a lista de compras e vê onde cada item sai mais barato antes de sair de casa. Pode ser instalado no celular como aplicativo (PWA).",
-    "tags": [
-      "HTML5",
-      "CSS3",
-      "JavaScript",
-      "PWA"
-    ],
-    "github": "https://github.com/nnascimento-l/economarket",
-    "deploy": "https://economarket.vercel.app"
-  },
-  {
     "id": "diagnostico-maslow",
     "titulo": "Diagnóstico de Motivação (Maslow)",
     "tipo": "Aplicação web",
@@ -74,6 +55,42 @@
     ],
     "github": "https://github.com/nnascimento-l/diagnostico-motivacao-maslow",
     "deploy": "https://diagnostico-motivacao-maslow.vercel.app"
+  },
+  {
+    "id": "quadro-de-refeicoes",
+    "titulo": "Quadro de Refeições",
+    "tipo": "Aplicação web",
+    "resumo": "Planejador semanal de refeições e marmitas para organizar o cardápio da semana.",
+    "miniatura": "assets/projetos/thumbs/quadro-de-refeicoes.png",
+    "imagem": "assets/projetos/quadro-de-refeicoes.png",
+    "galeria": [],
+    "descricao": "Planejador semanal de refeições e marmitas feito com HTML5, CSS3 e JavaScript puro para organizar o cardápio da semana com foco em rotina, praticidade e organização dia a dia.",
+    "tags": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Web App"
+    ],
+    "github": "https://github.com/nnascimento-l/quadro-de-refeicoes",
+    "deploy": "https://quadro-de-refeicoes.vercel.app"
+  },
+  {
+    "id": "f1-album",
+    "titulo": "F1 Digital Sticker Album",
+    "tipo": "Aplicação web",
+    "resumo": "Álbum digital de figurinhas da Fórmula 1 com livro folheável em 3D.",
+    "miniatura": "assets/projetos/thumbs/f1-album.jpg",
+    "imagem": "assets/projetos/f1-album.jpg",
+    "galeria": [],
+    "descricao": "Álbum digital interativo de figurinhas da Fórmula 1, com livro folheável em 3D e tema claro/escuro. Feito na Imersão Alura.",
+    "tags": [
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "Web Design"
+    ],
+    "github": "https://github.com/nnascimento-l/F1-Digital-Sticker-Album",
+    "deploy": "https://f1-digital-sticker-album.vercel.app"
   },
   {
     "id": "fruttino-andino",
@@ -108,23 +125,5 @@
     ],
     "github": "https://github.com/nnascimento-l/Analise-Interesse-Cursos-SENAI",
     "deploy": ""
-  },
-  {
-    "id": "f1-album",
-    "titulo": "F1-Digital-Sticker-Album",
-    "tipo": "Aplicação web",
-    "resumo": "Álbum digital de figurinhas da Fórmula 1 com livro folheável em 3D.",
-    "miniatura": "assets/projetos/thumbs/f1-album.jpg",
-    "imagem": "assets/projetos/f1-album.jpg",
-    "galeria": [],
-    "descricao": "Álbum digital interativo de figurinhas da Fórmula 1, com livro folheável em 3D e tema claro/escuro. Feito na Imersão Alura.",
-    "tags": [
-      "JavaScript",
-      "HTML5",
-      "CSS3",
-      "Web Design"
-    ],
-    "github": "https://github.com/nnascimento-l/F1-Digital-Sticker-Album",
-    "deploy": "https://f1-digital-sticker-album.vercel.app"
   }
 ]
